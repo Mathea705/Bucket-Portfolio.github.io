@@ -1,0 +1,158 @@
+
+/* Tag selector (p) — style ALL of that element
+Class (.special) — style SOME elements (reusable)
+ID (#unique) — style ONE specific element */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+@font-face {
+    font-family: 'Ethnocentric-Regular';
+    src: url('../fonts/Ethnocentric-Regular.otf') format('opentype');
+}
+
+h1 {
+    font-family: 'Ethnocentric-Regular', serif;
+    color: white;
+    text-shadow: 0 0 5px gray, 0 0 5px gray;
+    letter-spacing: 1.5px;
+     text-align: center;
+}
+
+h2 {
+    font-family: 'Ethnocentric-Regular', serif;
+     color: darkred;
+     text-shadow: 1.0px 1.0px 2px black;
+      letter-spacing: 1.5px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+   background-color: rgb(20, 20, 20);
+    color: white;
+    letter-spacing: 1.2px;
+    background-image: url('../images/honeycomb.png');
+
+}
+
+
+a {
+    color: white;
+}
+
+header {
+   background-color: darkred;
+    padding: 20px;
+    border: 10px outset rgb(110, 1, 1);
+
+}
+
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: space-around;
+    font-family: 'Ethnocentric-Regular', serif;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+     padding: 8px;
+    background-color: none;
+    border: 3px solid transparent;
+}
+
+nav ul li a:hover {
+    color: white;
+    background-color: rgb(110, 1, 1);;
+    padding: 8px;
+    border: 4px outset rgb(65, 0, 0);
+    transition: all 0.3s ease;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 3px;
+    border: 1px solid rgba(139, 0, 0, 0.5);
+    border-left: 3px solid darkred;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+section:hover {
+    border-left: 3px solid #ff4444;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5), 0 0 15px rgba(139, 0, 0, 0.4);
+}
+
+section ul {
+    list-style-type: none;
+}
+
+
+footer {
+    background-color: darkred;
+    text-align: center;
+    border: 3px outset rgb(110, 1, 1);
+
+}
+
+.image-card {
+    text-align: center;
+    transition: all 0.3s ease;
+     width: 45%;
+}
+
+.image-card:hover {
+    transform: scale(1.02);
+}
+
+.image-card img {
+    width: 400px;
+    height: 250px;
+    border: 3px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.image-card img:hover {
+    border-color: darkred;
+    box-shadow: 0 0 20px rgba(139, 0, 0, 0.5);
+}
+
+section a {
+    color: red;
+    transition: all 0.3s ease;
+}
+
+section a:hover {
+    color: white;
+}
+
+section ol li {
+    padding-left: 20px;
+    padding-bottom: 10px;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding-bottom: 100px;
+}
+
+.image-gallery h2 {
+    width: 100%;
+    text-align: center;
+}
+
+
